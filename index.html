@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E.T. L&C E.I.R.L. — Transporte Interprovincial</title>
+  <meta name="description" content="Empresa de transporte E.T. L&C E.I.R.L. Salidas diarias desde Huancayo a La Merced, Pichanaqui, Satipo, Villa Rica, Oxapampa, Lima y más." />
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome 6 -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
+  <!-- AOS Animations -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ══ NAVBAR ══ -->
+  <!-- Scroll progress -->
+  <div id="scrollProgress" class="scroll-progress"></div>
+
+  <nav class="navbar navbar-expand-lg navbar-dark lc-navbar sticky-top">
+    <div class="container">
+      <a class="navbar-brand lc-brand" href="">
+        <span class="brand-main">E.T. L<span class="brand-amp">&amp;</span>C</span>
+        <span class="brand-eirl">E.I.R.L.</span>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#destinos"><i class="fa-solid fa-map-location-dot me-1"></i>Destinos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#galeria"><i class="fa-solid fa-images me-1"></i>Galería</a></li>
+          <li class="nav-item"><a class="nav-link" href="#servicios"><i class="fa-solid fa-truck-fast me-1"></i>Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto"><i class="fa-solid fa-phone me-1"></i>Contacto</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-warning btn-sm fw-bold px-3 nav-wsp" href="https://wa.me/51999140410" target="_blank" rel="noopener">
+              <i class="fa-brands fa-whatsapp me-1"></i>WhatsApp
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══ HERO ══ -->
+  <section class="hero-section d-flex align-items-center">
+    <div class="hero-overlay"></div>
+    <div class="container position-relative z-1 py-5">
+      <div class="row align-items-center min-vh-hero">
+        <div class="col-lg-7" data-aos="fade-right" data-aos-duration="900">
+          <span class="hero-badge">
+            <i class="fa-solid fa-circle-dot me-2 text-warning"></i>Salidas diarias 03:00 AM – 10:00 PM
+          </span>
+          <h1 class="hero-title mt-3">
+            Viaja seguro,<br />
+            <span class="text-warning typed-text" id="typedText"></span>
+          </h1>
+          <p class="hero-sub mt-3">
+            Transporte interprovincial de pasajeros y encomiendas desde Huancayo hacia los destinos más importantes de la región central del Perú. Puntualidad, responsabilidad y garantía.
+          </p>
+          <div class="d-flex gap-3 flex-wrap mt-4">
+            <a href="#galeria" class="btn btn-warning btn-lg fw-bold px-4">
+              <i class="fa-solid fa-images me-2"></i>Ver destinos
+            </a>
+            <a href="#contacto" class="btn btn-outline-light btn-lg px-4">
+              <i class="fa-solid fa-calendar-check me-2"></i>Reservar ahora
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-5 d-none d-lg-flex justify-content-end" data-aos="fade-left" data-aos-duration="900" data-aos-delay="200">
+          <div class="hero-card-float">
+            <div class="hero-stat-card">
+              <i class="fa-solid fa-route fa-2x text-warning mb-2"></i>
+              <div class="fs-1 fw-black text-white lh-1">13+</div>
+              <div class="text-muted small">destinos cubiertos</div>
+            </div>
+            <div class="hero-stat-card">
+              <i class="fa-solid fa-clock fa-2x text-warning mb-2"></i>
+              <div class="fs-1 fw-black text-white lh-1">24/7</div>
+              <div class="text-muted small">disponibilidad</div>
+            </div>
+            <div class="hero-stat-card">
+              <i class="fa-solid fa-star fa-2x text-warning mb-2"></i>
+              <div class="fs-1 fw-black text-white lh-1">100%</div>
+              <div class="text-muted small">puntualidad</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <a href="#destinos"><i class="fa-solid fa-angles-down fa-bounce text-warning"></i></a>
+    </div>
+  </section>
+
+  <!-- ══ STATS BAR ══ -->
+  <div class="stats-bar py-3">
+    <div class="container">
+      <div class="row g-3 justify-content-center text-center">
+        <div class="col-6 col-md-3">
+          <div class="stat-num" data-target="13" data-suffix="+">13+</div>
+          <div class="stat-label"><i class="fa-solid fa-map-pin me-1"></i>Destinos</div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-num" data-target="2" data-suffix="">2</div>
+          <div class="stat-label"><i class="fa-solid fa-building me-1"></i>Agencias Huancayo</div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-num">24/7</div>
+          <div class="stat-label"><i class="fa-solid fa-clock me-1"></i>Disponibilidad</div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-num" data-target="100" data-suffix="%">100%</div>
+          <div class="stat-label"><i class="fa-solid fa-shield-halved me-1"></i>Garantía</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ DESTINOS ══ -->
+  <section id="destinos" class="section-bg-light py-5">
+    <div class="container py-4">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="section-badge">Nuestras rutas</span>
+        <h2 class="section-title mt-2">Destinos que cubrimos</h2>
+        <p class="section-sub mx-auto">Conectamos Huancayo con las principales ciudades de la selva central, sierra y costa del Perú.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+          <div class="ruta-card h-100">
+            <div class="ruta-icon-wrap bg-warning">
+              <i class="fa-solid fa-tree fa-lg text-dark"></i>
+            </div>
+            <h3 class="ruta-title">Selva Central</h3>
+            <div class="ruta-tags">
+              <span class="ruta-tag"><i class="fa-solid fa-location-dot me-1 text-warning"></i>La Merced</span>
+              <span class="ruta-tag"><i class="fa-solid fa-location-dot me-1 text-warning"></i>Pichanaqui</span>
+              <span class="ruta-tag"><i class="fa-solid fa-location-dot me-1 text-warning"></i>Satipo</span>
+              <span class="ruta-tag"><i class="fa-solid fa-location-dot me-1 text-warning"></i>Villa Rica</span>
+              <span class="ruta-tag"><i class="fa-solid fa-location-dot me-1 text-warning"></i>Oxapampa</span>
+              <span class="ruta-tag"><i class="fa-solid fa-location-dot me-1 text-warning"></i>Mazamari</span>
+              <span class="ruta-tag"><i class="fa-solid fa-location-dot me-1 text-warning"></i>San Martín de Pangoa</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="ruta-card h-100">
+            <div class="ruta-icon-wrap bg-warning">
+              <i class="fa-solid fa-mountain fa-lg text-dark"></i>
+            </div>
+            <h3 class="ruta-title">Sierra y Costa</h3>
+            <div class="ruta-tags">
+              <span class="ruta-tag"><i class="fa-solid fa-location-dot me-1 text-warning"></i>Huancayo</span>
+              <span class="ruta-tag"><i class="fa-solid fa-location-dot me-1 text-warning"></i>Tarma</span>
+              <span class="ruta-tag"><i class="fa-solid fa-location-dot me-1 text-warning"></i>La Oroya</span>
+              <span class="ruta-tag"><i class="fa-solid fa-location-dot me-1 text-warning"></i>Cerro de Pasco</span>
+              <span class="ruta-tag"><i class="fa-solid fa-location-dot me-1 text-warning"></i>Huánuco</span>
+              <span class="ruta-tag"><i class="fa-solid fa-location-dot me-1 text-warning"></i>Lima</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="ruta-card h-100">
+            <div class="ruta-icon-wrap bg-warning">
+              <i class="fa-solid fa-box fa-lg text-dark"></i>
+            </div>
+            <h3 class="ruta-title">Encomiendas</h3>
+            <div class="ruta-tags">
+              <span class="ruta-tag"><i class="fa-solid fa-check me-1 text-warning"></i>Entrega a domicilio</span>
+              <span class="ruta-tag"><i class="fa-solid fa-check me-1 text-warning"></i>Rápido y seguro</span>
+              <span class="ruta-tag"><i class="fa-solid fa-check me-1 text-warning"></i>A todos los destinos</span>
+              <span class="ruta-tag"><i class="fa-solid fa-check me-1 text-warning"></i>Rastreo de paquete</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ GALERÍA ══ -->
+  <section id="galeria" class="py-5 bg-dark">
+    <div class="container py-4">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="section-badge">Conoce los destinos</span>
+        <h2 class="section-title text-white mt-2">Galería de destinos</h2>
+        <p class="section-sub text-secondary mx-auto">Descubre la belleza de cada lugar. Haz clic en cualquier imagen para verla en detalle.</p>
+      </div>
+
+      <!-- Filtros -->
+      <div class="d-flex gap-2 flex-wrap justify-content-center mb-4" data-aos="fade-up" data-aos-delay="100">
+        <button class="filter-btn active" data-filter="all"><i class="fa-solid fa-border-all me-1"></i>Todos</button>
+        <button class="filter-btn" data-filter="selva"><i class="fa-solid fa-leaf me-1"></i>Selva Central</button>
+        <button class="filter-btn" data-filter="sierra"><i class="fa-solid fa-mountain-sun me-1"></i>Sierra y Costa</button>
+      </div>
+
+      <!-- Grid -->
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <!-- ══ LIGHTBOX ══ -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lbClose"><i class="fa-solid fa-xmark"></i></button>
+      <button class="lightbox-nav lightbox-prev" id="lbPrev"><i class="fa-solid fa-chevron-left"></i></button>
+      <img src="" alt="" id="lbImg" />
+      <button class="lightbox-nav lightbox-next" id="lbNext"><i class="fa-solid fa-chevron-right"></i></button>
+      <div class="lightbox-caption" id="lbCaption"></div>
+    </div>
+  </div>
+
+  <!-- ══ SERVICIOS ══ -->
+  <section id="servicios" class="section-bg-light py-5">
+    <div class="container py-4">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="section-badge">Lo que ofrecemos</span>
+        <h2 class="section-title mt-2">Nuestros servicios</h2>
+        <p class="section-sub mx-auto">Pensados para tu comodidad y tranquilidad en cada viaje.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+          <div class="servicio-card text-center h-100">
+            <div class="servicio-icon-wrap"><i class="fa-solid fa-house fa-xl"></i></div>
+            <h4 class="servicio-title">Recojo a domicilio</h4>
+            <p class="servicio-desc">Te recogemos desde la puerta de tu casa. Sin estrés ni demoras.</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="servicio-card text-center h-100">
+            <div class="servicio-icon-wrap"><i class="fa-solid fa-clock fa-xl"></i></div>
+            <h4 class="servicio-title">Salidas diarias</h4>
+            <p class="servicio-desc">Todos los días de 03:00 AM a 10:00 PM sin excepción.</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="servicio-card text-center h-100">
+            <div class="servicio-icon-wrap"><i class="fa-solid fa-box-open fa-xl"></i></div>
+            <h4 class="servicio-title">Encomiendas</h4>
+            <p class="servicio-desc">Enviamos tus paquetes con entrega a domicilio en todos los destinos.</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="servicio-card text-center h-100">
+            <div class="servicio-icon-wrap"><i class="fa-solid fa-shield-halved fa-xl"></i></div>
+            <h4 class="servicio-title">Garantía total</h4>
+            <p class="servicio-desc">Puntualidad, responsabilidad y garantía en cada uno de nuestros viajes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CONTACTO ══ -->
+  <section id="contacto" class="py-5 bg-dark">
+    <div class="container py-4">
+      <div class="row g-5">
+        <div class="col-lg-6" data-aos="fade-right">
+          <span class="section-badge">Contáctanos</span>
+          <h2 class="section-title text-white mt-2">Reserva tu viaje hoy</h2>
+          <p class="text-secondary mb-4">Estamos listos para llevarte a tu destino. Comunícate con nosotros y coordina tu viaje.</p>
+
+          <div class="contact-item">
+            <div class="contact-icon-wrap"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <div class="contact-label">Agencia principal</div>
+              <div class="contact-value">Av. San Carlos N° 135, Huancayo</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon-wrap"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <div class="contact-label">Sucursal</div>
+              <div class="contact-value">Pilcomayo, Av. Parra 2911, Huancayo</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon-wrap"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <div class="contact-label">Limber Coz</div>
+              <a href="tel:+51999140410" class="contact-value contact-link">999 140 410</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon-wrap"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <div class="contact-label">Administración</div>
+              <a href="tel:+51991026605" class="contact-value contact-link">991 026 605</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6" data-aos="fade-left" data-aos-delay="150">
+          <div class="cta-card text-center">
+            <i class="fa-brands fa-whatsapp fa-4x text-success mb-3"></i>
+            <h3 class="text-white fw-bold">¿Listo para viajar?</h3>
+            <p class="text-secondary mb-4">Escríbenos por WhatsApp y coordinamos tu viaje de forma rápida y sencilla.</p>
+            <a href="https://wa.me/51999140410?text=Hola%2C%20quiero%20reservar%20un%20viaje%20con%20E.T.%20L%26C"
+               class="btn btn-success btn-lg fw-bold w-100 mb-3" target="_blank" rel="noopener">
+              <i class="fa-brands fa-whatsapp me-2"></i>Escribir por WhatsApp
+            </a>
+            <a href="tel:+51999140410" class="btn btn-outline-warning btn-lg fw-bold w-100">
+              <i class="fa-solid fa-phone me-2"></i>Llamar ahora
+            </a>
+
+            <div class="cta-badges mt-4">
+              <span><i class="fa-solid fa-circle-check text-warning me-1"></i>Recojo a domicilio</span>
+              <span><i class="fa-solid fa-circle-check text-warning me-1"></i>Salidas diarias</span>
+              <span><i class="fa-solid fa-circle-check text-warning me-1"></i>Encomiendas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="lc-footer py-4">
+    <div class="container text-center">
+      <div class="footer-brand mb-1">E.T. L&amp;C E.I.R.L.</div>
+      <p class="text-muted small mb-0">
+        <i class="fa-solid fa-location-dot me-1 text-warning"></i>Huancayo, Perú &nbsp;·&nbsp;
+        Puntualidad · Responsabilidad · Garantía
+      </p>
+      <div class="footer-dev mt-3">
+        <a href="https://joshegatito.github.io/dev/" target="_blank" rel="noopener" class="footer-dev-link">
+          <i class="fa-solid fa-code me-1"></i>Dev <strong>Jose Galvan</strong>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <!-- Gallery + Typing + Init -->
+  <script src="js/gallery.js"></script>
+</body>
+</html>
